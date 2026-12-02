@@ -1,6 +1,5 @@
 import Mathlib
 import PEqualNP.Defs
-import PEqualNP.Defs.UniformTemplate
 
 namespace PEqualNP.Outside.L_lib_7510
 
